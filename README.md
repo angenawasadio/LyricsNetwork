@@ -1,2 +1,2 @@
 # LyricsNetwork
-èRepertoires de chants avec liens videos vers les diffrentes versions
+Répertoires de chants avec liens vidéos vers les différentes versions
